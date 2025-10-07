@@ -1,0 +1,144 @@
+{
+  "uuid": "323212fb91384bcd1b94416c2bfff91e",
+  "path": "Offline/slave",
+  "name": "slave",
+  "content": "",
+  "created_at": "2025-01-06 16:47:18",
+  "updated_at": "2025-01-08 21:39:02",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "b40535ee5b67c67e35e583ea139e59dd",
+      "title": "slave v1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "64171115dbcb40fab3cb48d973c4be73": 1,
+        "6b4734eba1714e9a9bc44ea1445ea515": 1,
+        "eefe2a7dee6a4718bed0942e5e004075": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "WS2812B-B",
+          1,
+          "LED-SMD_4P-L5.0-W5.0-BL_TC5050RGB",
+          "LED1",
+          {
+            "Manufacturer Part": "WS2812B-B/W",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114586"
+          }
+        ],
+        [
+          "MB6F",
+          1,
+          "MBF_L4.8-W3.9-P2.50-LS6.7-BL",
+          "U1",
+          {
+            "Manufacturer Part": "MB6F",
+            "Manufacturer": "YONGYUTAI(永裕泰)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2892565"
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "U7",
+          {
+            "Manufacturer Part": "SH18B104K500CT",
+            "Manufacturer": "Walsin(华新科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C880810"
+          }
+        ]
+      ],
+      "updateTime": 1736176934,
+      "createTime": 1736171238,
+      "histories": [],
+      "created_at": "2025-01-06 16:47:18",
+      "updated_at": "2025-01-06 18:22:14"
+    },
+    {
+      "uuid": "62ec7079d539fcd4c012c8b823d74b56",
+      "puuid": "0b4a2be46aa472d282de06bebf4fa738",
+      "title": "PCB_slave",
+      "filename": "PCB_slave.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "8130b592289a4348a2359025240ef2f0": 1,
+        "b35fed5ddf5e4021ba246f9ae12a01b5": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "WS2812B-B",
+          1,
+          "LED-SMD_4P-L5.0-W5.0-BL_TC5050RGB",
+          "LED1",
+          {
+            "Manufacturer Part": "WS2812B-B/W",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114586"
+          }
+        ],
+        [
+          "MB6F",
+          1,
+          "MBF_L4.8-W3.9-P2.50-LS6.7-BL",
+          "U1",
+          {
+            "Manufacturer Part": "MB6F",
+            "Manufacturer": "YONGYUTAI(永裕泰)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2892565"
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "U7",
+          {
+            "Manufacturer Part": "SH18B104K500CT",
+            "Manufacturer": "Walsin(华新科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C880810"
+          }
+        ]
+      ],
+      "updateTime": 1736361542,
+      "createTime": 1736177124,
+      "histories": [],
+      "created_at": "2025-01-06 18:25:24",
+      "updated_at": "2025-01-08 21:39:02"
+    }
+  ],
+  "sort": [],
+  "title": "slave",
+  "foldername": "slave",
+  "schfilename": "slave.json",
+  "schfilemtime": 1736176934889
+}

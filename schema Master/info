@@ -1,0 +1,329 @@
+{
+  "uuid": "38d826f82390fd6abd4803302b02d1ab",
+  "path": "Offline/master",
+  "name": "master",
+  "content": "",
+  "created_at": "2024-12-30 19:18:42",
+  "updated_at": "2025-01-10 15:11:56",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "bb6c56de2c8774864bbe3b2342b67670",
+      "title": "master v1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "62d78bc2a5cb4e658e373c2ceac0b92e": 1,
+        "588dac9f81df8f83843513972963b454": 1,
+        "63866395d98f4d4fbd65ca613e12c2a7": 1,
+        "ea7ff3658ff84d9496c57349d4593828": 1,
+        "10b33fd833c14cb698d2680e383ac3ad": 1,
+        "ec396171ddf64e66a785c89c626c9214": 1,
+        "6b4734eba1714e9a9bc44ea1445ea515": 1,
+        "3883190759ce4614a29553e95f61199a": 1,
+        "64171115dbcb40fab3cb48d973c4be73": 1,
+        "adfd80de0b0047ddb041c50769f5694b": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-SMD_BD8.0-L8.3-W8.3-RD",
+          "C1",
+          {
+            "Manufacturer Part": "VEJ102M0JTR-0810",
+            "Manufacturer": "lelon(立隆)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C134755"
+          }
+        ],
+        [
+          "WS2812B-B",
+          1,
+          "LED-SMD_4P-L5.0-W5.0-BL_TC5050RGB",
+          "LED1",
+          {
+            "Manufacturer Part": "WS2812B-B/W",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114586"
+          }
+        ],
+        [
+          "ESP-WROOM-32E",
+          1,
+          "COMM-SMD_ESP-WROOM-32D",
+          "U1",
+          {
+            "Manufacturer Part": "ESP-WROOM-32E",
+            "Manufacturer": "DOIT(四博智联)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19949066"
+          }
+        ],
+        [
+          "100uF",
+          1,
+          "C1206",
+          "U2",
+          {
+            "Manufacturer Part": "CGA1206X5R107M100NT",
+            "Manufacturer": "HRE(芯声)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6119961"
+          }
+        ],
+        [
+          "AMS1117-3.3",
+          1,
+          "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+          "U3",
+          {
+            "Manufacturer Part": "AMS1117-3.3",
+            "Manufacturer": "AMS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6186"
+          }
+        ],
+        [
+          "2.54-1*2",
+          1,
+          "HDR-TH_2P-P2.54-V-M",
+          "U4",
+          {
+            "Manufacturer Part": "2.54-1*2",
+            "Manufacturer": "ZHOURI(洲日)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5116481"
+          }
+        ],
+        [
+          "2.54-1*4",
+          1,
+          "HDR-TH_4P-P2.54-V-M-1",
+          "U5",
+          {
+            "Manufacturer Part": "2.54-1*4",
+            "Manufacturer": "ZHOURI(洲日)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5116483"
+          }
+        ],
+        [
+          "W25Q128FVSG",
+          1,
+          "SOIC-8_L5.2-W5.2-P1.27-LS7.9-BL",
+          "U6",
+          {
+            "Manufacturer Part": "W25Q128FVSG",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900022211"
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "U7",
+          {
+            "Manufacturer Part": "SH18B104K500CT",
+            "Manufacturer": "Walsin(华新科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C880810"
+          }
+        ],
+        [
+          "10kΩ",
+          1,
+          "R0603",
+          "U8",
+          {
+            "Manufacturer Part": "TC0325F1002T5F",
+            "Manufacturer": "UNI-ROYAL(厚声)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2989021"
+          }
+        ]
+      ],
+      "updateTime": 1736101765,
+      "createTime": 1735575523,
+      "histories": [],
+      "created_at": "2024-12-30 19:18:43",
+      "updated_at": "2025-01-05 21:29:25"
+    },
+    {
+      "uuid": "324f724e1f15fb5eba1d88e4257180d5",
+      "puuid": "38d826f82390fd6abd4803302b02d1ab",
+      "title": "master_v1",
+      "filename": "master_v1.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "1c7b5cef99e144a6a989e37b98072487": 1,
+        "8130b592289a4348a2359025240ef2f0": 1,
+        "0891a5b7798b452f8ccd13bd80031fb7": 1,
+        "7bdec8012728462a85919a4d0d033579": 1,
+        "02ae667aca734971be8a5f58143dd564": 1,
+        "e6b180e1316a4d0690f78b72797504c2": 1,
+        "31a453d5adfc45cea944a6450adf2918": 1,
+        "243ab068498f481e95413ab65f34bb50": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 1,
+        "398691f1f785460098bbe5ee6590333c": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-SMD_BD8.0-L8.3-W8.3-RD",
+          "C1",
+          {
+            "Manufacturer Part": "VEJ102M0JTR-0810",
+            "Manufacturer": "lelon(立隆)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C134755"
+          }
+        ],
+        [
+          "WS2812B-B",
+          1,
+          "LED-SMD_4P-L5.0-W5.0-BL_TC5050RGB",
+          "LED1",
+          {
+            "Manufacturer Part": "WS2812B-B/W",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114586"
+          }
+        ],
+        [
+          "ESP-WROOM-32E",
+          1,
+          "COMM-SMD_ESP-WROOM-32D",
+          "U1",
+          {
+            "Manufacturer Part": "ESP-WROOM-32E",
+            "Manufacturer": "DOIT(四博智联)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19949066"
+          }
+        ],
+        [
+          "100uF",
+          1,
+          "C1206",
+          "U2",
+          {
+            "Manufacturer Part": "CGA1206X5R107M100NT",
+            "Manufacturer": "HRE(芯声)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6119961"
+          }
+        ],
+        [
+          "AMS1117-3.3",
+          1,
+          "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+          "U3",
+          {
+            "Manufacturer Part": "AMS1117-3.3",
+            "Manufacturer": "AMS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6186"
+          }
+        ],
+        [
+          "2.54-1*2",
+          1,
+          "HDR-TH_2P-P2.54-V-M",
+          "U4",
+          {
+            "Manufacturer Part": "2.54-1*2",
+            "Manufacturer": "ZHOURI(洲日)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5116481"
+          }
+        ],
+        [
+          "2.54-1*4",
+          1,
+          "HDR-TH_4P-P2.54-V-M-1",
+          "U5",
+          {
+            "Manufacturer Part": "2.54-1*4",
+            "Manufacturer": "ZHOURI(洲日)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5116483"
+          }
+        ],
+        [
+          "W25Q128FVSG",
+          1,
+          "SOIC-8_L5.2-W5.2-P1.27-LS7.9-BL",
+          "U6",
+          {
+            "Manufacturer Part": "W25Q128FVSG",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900022211"
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "U7",
+          {
+            "Manufacturer Part": "SH18B104K500CT",
+            "Manufacturer": "Walsin(华新科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C880810"
+          }
+        ],
+        [
+          "10kΩ",
+          1,
+          "R0603",
+          "U8",
+          {
+            "Manufacturer Part": "TC0325F1002T5F",
+            "Manufacturer": "UNI-ROYAL(厚声)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2989021"
+          }
+        ]
+      ],
+      "updateTime": 1736511116,
+      "createTime": 1736102046,
+      "histories": [],
+      "created_at": "2025-01-05 21:34:06",
+      "updated_at": "2025-01-10 15:11:56"
+    }
+  ],
+  "sort": [
+    "bb6c56de2c8774864bbe3b2342b67670",
+    "3706f4720ca6107388460ddcabdf6c4d"
+  ],
+  "title": "master",
+  "foldername": "master",
+  "schfilename": "master.json",
+  "schfilemtime": 1736101765949
+}
