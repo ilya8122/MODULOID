@@ -1,0 +1,75 @@
+[1/5] cmd.exe /C "cd /D C:\Users\ilya\workspace\spp_server\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/ilya/workspace/spp_server/build/partition_table/partition-table.bin C:/Users/ilya/workspace/spp_server/build/spp_server.bin"
+spp_server.bin binary size 0xe1920 bytes. Smallest app partition is 0x100000 bytes. 0x1e6e0 bytes (12%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D C:\Users\ilya\workspace\spp_server\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.3_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/ilya/workspace/spp_server/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6880 bytes. 0x780 bytes (7%) free.
+[2/3] cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.3.1\components\esptool_py && C:\Espressif\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.3.1 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.3_py3.11_env/Scripts/python.exe;;C:/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/esptool/esptool.py;--chip;esp32 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Users/ilya/workspace/spp_server/build -P C:/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/run_seriesptool.py --chip esp32 -p COM8 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 spp_server.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.8.1
+Serial port COM8
+Connecting........
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 78:42:1c:69:8a:70
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000f1fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26752 bytes to 16360...
+Writing at 0x00001000... (100 %)
+Wrote 26752 bytes (16360 compressed) at 0x00001000 in 0.6 seconds (effective 386.3 kbit/s)...
+Hash of data verified.
+Compressed 923936 bytes to 599876...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001d3bd... (5 %)
+Writing at 0x000266ef... (8 %)
+Writing at 0x0002b583... (10 %)
+Writing at 0x000336c1... (13 %)
+Writing at 0x0003d2c2... (16 %)
+Writing at 0x00042e03... (18 %)
+Writing at 0x00048202... (21 %)
+Writing at 0x0004ddb9... (24 %)
+Writing at 0x00053420... (27 %)
+Writing at 0x00058dde... (29 %)
+Writing at 0x0005e4b8... (32 %)
+Writing at 0x00063961... (35 %)
+Writing at 0x00069466... (37 %)
+Writing at 0x0006eb0b... (40 %)
+Writing at 0x00074108... (43 %)
+Writing at 0x000793c2... (45 %)
+Writing at 0x0007e8c2... (48 %)
+Writing at 0x00083e62... (51 %)
+Writing at 0x0008953a... (54 %)
+Writing at 0x0008edc4... (56 %)
+Writing at 0x00094550... (59 %)
+Writing at 0x0009978a... (62 %)
+Writing at 0x0009eb81... (64 %)
+Writing at 0x000a3e00... (67 %)
+Writing at 0x000a8e79... (70 %)
+Writing at 0x000ae79e... (72 %)
+Writing at 0x000b46dd... (75 %)
+Writing at 0x000baa04... (78 %)
+Writing at 0x000c069d... (81 %)
+Writing at 0x000c85d7... (83 %)
+Writing at 0x000d1c26... (86 %)
+Writing at 0x000d7e06... (89 %)
+Writing at 0x000dd977... (91 %)
+Writing at 0x000e338a... (94 %)
+Writing at 0x000e8fa9... (97 %)
+Writing at 0x000ee161... (100 %)
+Wrote 923936 bytes (599876 compressed) at 0x00010000 in 14.5 seconds (effective 508.5 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 1117.1 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+al_tool.cmake"
